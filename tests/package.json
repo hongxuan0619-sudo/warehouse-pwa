@@ -1,0 +1,12 @@
+{
+  "name": "warehouse-pwa-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "warehouse-pwa 回归测试（无真实 Supabase；纯 Node + jsdom + mock）",
+  "scripts": {
+    "test": "node --test unit.test.js smoke.test.js view3d.test.js"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}
